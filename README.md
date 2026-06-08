@@ -10,7 +10,7 @@
 
 ---
 
-##1. Ý tưởng nối tiếp từ Lab 04 sang Lab 05
+## 1. Ý tưởng nối tiếp từ Lab 04 sang Lab 05
 
 Trong Lab 04, luồng làm việc tập trung vào việc kiểm thử một service được đóng gói trong Docker:
 
