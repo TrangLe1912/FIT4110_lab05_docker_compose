@@ -6,7 +6,7 @@
 **Repo nền:** `FIT4110_lab04_docker_packaging`
 
 > Lab 04 đã chứng minh rằng một API chạy trên máy cá nhân có thể được đóng gói thành container và kiểm thử lại bằng Postman/Newman.  
-> Lab 05 mở rộng tư duy đó: thay vì một container đơn lẻ, chúng ta phải phối hợp **nhiều** dịch vụ thông qua Docker Compose. Đây là bước đệm trực tiếp để tham gia plug‑a‑thon – nơi mọi nhóm gắn kết dịch vụ của mình vào một hệ sinh thái chung【2†L327-L328】.
+> Lab 05 mở rộng tư duy đó: thay vì một container đơn lẻ, chúng ta phải phối hợp **nhiều** dịch vụ thông qua Docker Compose. Đây là bước đệm trực tiếp để tham gia plug‑a‑thon – nơi mọi nhóm gắn kết dịch vụ của mình vào một hệ sinh thái chung.
 
 ---
 
@@ -271,4 +271,4 @@ Sau Buổi 5, nhóm cần chứng minh thêm:
 Hệ thống nhiều service có thể phối hợp trơn tru thông qua Docker Compose, với readiness rõ ràng và kiểm thử end‑to‑end.
 ```
 
-Điều này là tiền đề để chuẩn bị cho plug‑a‑thon, nơi các nhóm sẽ “cắm vào” hệ sinh thái chung của lớp và vận hành nhiều service cùng lúc【2†L327-L328】.
+Điều này là tiền đề để chuẩn bị cho plug‑a‑thon, nơi các nhóm sẽ “cắm vào” hệ sinh thái chung của lớp và vận hành nhiều service cùng lúc.
